@@ -40,6 +40,7 @@ Documenting my problem-solving journey through Data Structures and Algorithms us
 | [3665-twisted-mirror-path-count](https://github.com/HarithaKongi/LeetCode/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/HarithaKongi/LeetCode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/HarithaKongi/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/HarithaKongi/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/HarithaKongi/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/HarithaKongi/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HarithaKongi/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -185,6 +186,7 @@ Documenting my problem-solving journey through Data Structures and Algorithms us
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HarithaKongi/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/HarithaKongi/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/HarithaKongi/LeetCode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/HarithaKongi/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HarithaKongi/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -211,6 +213,7 @@ Documenting my problem-solving journey through Data Structures and Algorithms us
 | [2301-match-substring-after-replacement](https://github.com/HarithaKongi/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/HarithaKongi/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/HarithaKongi/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/HarithaKongi/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/HarithaKongi/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
@@ -219,6 +222,7 @@ Documenting my problem-solving journey through Data Structures and Algorithms us
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HarithaKongi/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HarithaKongi/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HarithaKongi/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/HarithaKongi/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
